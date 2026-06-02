@@ -1,0 +1,115 @@
+/* Jay Patel */
+
+
+header, hgroup, nav, footer, figure, figcaption, aside, section, article {
+    display: block;
+}
+
+/* whole page background */
+body {
+    background-color: #00569F;
+    background-image: url(ptrbackground.jpg);
+    background-repeat: repeat-x;
+    color: #666666;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* main box, centered */
+#wrapper {
+    width: 80%;
+    min-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    background-color: #90C7E3;
+}
+
+/* dark title bar, sunset pic on the right */
+header {
+    background-color: #000033;
+    background-image: url(sunset.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    color: #FFFFFF;
+}
+
+h1 {
+    margin: 0;
+    padding: 10px;
+}
+
+h2 {
+    color: #3399CC;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* left menu */
+nav {
+    float: left;
+    width: 170px;
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+    font-size: 20px;
+}
+
+nav a {
+    color: #000033;
+    text-decoration: none;
+}
+
+nav a:visited {
+    color: #344873;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+}
+
+#content {
+    background-color: #FFFFFF;
+    margin-left: 190px;
+    padding-top: 10px; /* added padding so therres no blue gap on top */
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+}
+
+/* float the pic so text wraps around it when scaled */
+#content img {
+    float: left;
+    margin-right: 20px;
+}
+
+/* bullet points */
+#content ul {
+    list-style-image: url(marker.gif);
+}
+
+.resort {
+    color: #5C7FA3;
+    font-weight: bold;
+}
+
+#contact {
+    font-size: 14px;
+}
+
+footer {
+    clear: both; /* so the footer goes under the floats */
+    background-color: #FFFFFF;
+    margin-left: 190px;
+    padding: 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12px;
+    font-style: italic;
+}
